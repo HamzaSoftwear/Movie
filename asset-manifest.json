@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/Movie/static/css/main.f7150988.css",
+    "main.js": "/Movie/static/js/main.8d4ffc12.js",
+    "static/media/boxicons.svg": "/Movie/static/media/boxicons.045b05bf2dc119267a90.svg",
+    "static/media/footer-bg.jpg": "/Movie/static/media/footer-bg.67e95f05e76a8cebf7e2.jpg",
+    "static/media/boxicons.eot": "/Movie/static/media/boxicons.092b78589f3f53e60030.eot",
+    "static/media/boxicons.woff": "/Movie/static/media/boxicons.0f4528cf3c75a4b361c0.woff",
+    "static/media/boxicons.ttf": "/Movie/static/media/boxicons.cbd149c55e2396cb52e7.ttf",
+    "static/media/moviLogo1.png": "/Movie/static/media/moviLogo1.04129ec7459a9265fc0d.png",
+    "static/media/boxicons.woff2": "/Movie/static/media/boxicons.8d765747a5588f36ff61.woff2",
+    "index.html": "/Movie/index.html",
+    "main.f7150988.css.map": "/Movie/static/css/main.f7150988.css.map",
+    "main.8d4ffc12.js.map": "/Movie/static/js/main.8d4ffc12.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f7150988.css",
+    "static/js/main.8d4ffc12.js"
+  ]
+}
