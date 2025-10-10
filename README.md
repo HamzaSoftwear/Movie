@@ -3,7 +3,7 @@
 A modern React application for browsing movies and TV shows using a **public REST API** (TMDB).  
 Includes features such as search, filtering, detailed movie pages, favorites, and responsive UI — all powered by React.
 
-> **Demo:** ()  
+> **Demo:** (https://hamzasoftwear.github.io/Movie/)  
 > **Design System:** Bootsrap / CSS Modules  
 
 
